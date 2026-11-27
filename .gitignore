@@ -1,0 +1,28 @@
+# Secrets & credentials — never commit
+*.pem
+*.key
+*.env
+.env
+.env.*
+credentials*.json
+*token*.json
+*secret*
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# HuntSeeker run outputs (keep findings/reports out of git by default)
+findings*.json
+report*.md
+engagements/
